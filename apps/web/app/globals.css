@@ -1,0 +1,145 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #faf9f2;
+  --color-pine: #173e32;
+  --color-clay: #a4411c;
+  --color-muted: #506359;
+  --color-line: #d6dbcc;
+}
+body {
+  background: var(--color-paper);
+  color: var(--color-pine);
+  font-family: Arial, sans-serif;
+  width: min(89%, 1180px);
+  margin: auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+header,
+footer {
+  padding: 1.4rem 0;
+  font-size: 0.875rem;
+}
+header,
+.brand {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+header {
+  border-bottom: 1px solid var(--color-line);
+}
+.brand {
+  gap: 0.45rem;
+  font-size: 1.4rem;
+  letter-spacing: -0.06em;
+}
+footer {
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+main {
+  margin: auto 0;
+  padding: 3rem 0;
+}
+.hero {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+.terrain {
+  width: 100%;
+  border-radius: 1.2rem;
+}
+.eyebrow {
+  color: var(--color-clay);
+  font: bold 0.8rem monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 1.4rem;
+}
+h1 {
+  font:
+    500 clamp(2.35rem, 6vw, 5rem) / 1.04 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+}
+em {
+  color: var(--color-clay);
+  font-size: 0.88em;
+}
+.copy {
+  max-width: 46ch;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 1.6rem 0 2rem;
+  color: var(--color-muted);
+}
+.action {
+  display: inline-flex;
+  gap: 1.5rem;
+  background: var(--color-pine);
+  color: white;
+  border-radius: 0.6rem;
+  padding: 1rem 1.5rem;
+  font-weight: bold;
+}
+.action:hover {
+  background: var(--color-clay);
+}
+.note,
+#result {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  color: var(--color-muted);
+  overflow-wrap: anywhere;
+}
+.picker {
+  max-width: 38rem;
+  margin: auto;
+  text-align: center;
+}
+.picker .copy {
+  margin-inline: auto;
+}
+.box {
+  border: 2px dashed #87978a;
+  padding: 3rem 1rem;
+  border-radius: 1rem;
+}
+#result.error {
+  color: var(--color-clay);
+}
+button,
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  cursor: pointer;
+}
+button,
+nav a {
+  padding: 0.8rem 0;
+}
+@media (min-width: 800px) {
+  .hero {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 5%;
+  }
+  main {
+    padding: 4rem 0;
+  }
+}
+@media (max-width: 380px) {
+  nav.flex {
+    gap: 0.7rem;
+  }
+  .brand {
+    font-size: 1.15rem;
+  }
+  header {
+    font-size: 0.8rem;
+  }
+}

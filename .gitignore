@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.pnpm-store/
+*.tsbuildinfo
+next-env.d.ts
+coverage/
+playwright-report/
+test-results/
+.env*
+!.env.example
+.DS_Store
+*.log
+*.gpx
+!fixtures/gpx/*.gpx

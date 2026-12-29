@@ -1,0 +1,29 @@
+import Link from "next/link";
+import Terrain from "./terrain";
+export default function Home() {
+  return (
+    <div className="hero">
+      <section>
+        <p className="eyebrow">The RideLink vision</p>
+        <h1>
+          One route.
+          <br />
+          Any rider.
+          <br />
+          <em>Any navigation app.</em>
+        </h1>
+        <p className="copy">
+          Planning a group ride? We’re building a way to share one GPX link and
+          let each rider choose how to open the route.
+        </p>
+        <Link className="action" href="/upload">
+          Try the file picker <span aria-hidden="true">→</span>
+        </Link>
+        <p className="note">
+          Preview only. Sharing is unavailable and app support is unverified.
+        </p>
+      </section>
+      <Terrain />
+    </div>
+  );
+}
