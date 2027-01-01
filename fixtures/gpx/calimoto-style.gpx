@@ -1,0 +1,8 @@
+<gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1" creator="calimoto gpx export (https://calimoto.com)" xmlns:a="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+<trk><trkseg>
+<trkpt lat="0" lon="0"><ele>0</ele><time>2001-01-01T00:00:00Z</time></trkpt>
+<trkpt lat="0.5877059" lon="0"><ele>1</ele><time>2001-01-01T00:00:01Z</time></trkpt>
+<trkpt lat="0.5877059" lon="0.1188902"><ele>2</ele><time>2001-01-01T00:00:02Z</time></trkpt>
+<trkpt lat="0" lon="0.1188902"><ele>3</ele><time>2001-01-01T00:00:03Z</time></trkpt>
+</trkseg></trk>
+</gpx>

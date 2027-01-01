@@ -1,0 +1,10 @@
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Synthetic">
+<metadata><name> A &amp; B </name><desc>Test</desc><author><name>Example</name></author><keywords>test</keywords></metadata>
+<wpt lat="1" lon="2"><name>Marker</name><sym>Flag</sym></wpt>
+<rte><name>Plan</name><number>2</number><rtept lat="3" lon="4"/><rtept lat="4" lon="4"/></rte>
+<trk><name>Trace</name><trkseg>
+<trkpt lat="0" lon="0"><ele>-2.5</ele><time>2001-01-01T00:00:00Z</time></trkpt>
+<trkpt lat="0" lon="1"/>
+<trkpt lat="0" lon="2"><ele>100</ele></trkpt>
+</trkseg></trk>
+</gpx>

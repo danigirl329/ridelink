@@ -17,10 +17,10 @@ export default function Home() {
           let each rider choose how to open the route.
         </p>
         <Link className="action" href="/upload">
-          Try the file picker <span aria-hidden="true">→</span>
+          Preview a GPX file <span aria-hidden="true">→</span>
         </Link>
         <p className="note">
-          Preview only. Sharing is unavailable and app support is unverified.
+          Sharing is limited to the local prototype. App support is unverified.
         </p>
       </section>
       <Terrain />

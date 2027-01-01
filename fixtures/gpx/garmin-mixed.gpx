@@ -1,0 +1,11 @@
+<gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1" creator="REVER https://a.rever.co" xmlns:vendor="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+<rte><rtept lat="0" lon="0"><extensions><vendor:RoutePointExtension><vendor:rpt lat="0" lon="0"/><vendor:rpt lat="0" lon="0"/><vendor:rpt lat="0.5877059" lon="0"/></vendor:RoutePointExtension><vendor:RoutePointExtension><vendor:rpt lat="40" lon="0"/><vendor:rpt lat="41" lon="0"/></vendor:RoutePointExtension></extensions></rtept>
+<rtept lat="0" lon="0.1188902"><extensions><vendor:RoutePointExtension><vendor:rpt lat="55" lon="0"/><vendor:rpt lat="56" lon="0"/></vendor:RoutePointExtension></extensions></rtept>
+</rte><rte><rtept lat="75" lon="0"><extensions><vendor:RoutePointExtension><vendor:rpt lat="75" lon="0"/><vendor:rpt lat="76" lon="0"/></vendor:RoutePointExtension></extensions></rtept>
+</rte><trk><trkseg>
+<trkpt lat="0" lon="0"></trkpt>
+<trkpt lat="0.5877059" lon="0"></trkpt>
+<trkpt lat="0.5877059" lon="0.1188902"></trkpt>
+<trkpt lat="0" lon="0.1188902"></trkpt>
+</trkseg></trk>
+</gpx>

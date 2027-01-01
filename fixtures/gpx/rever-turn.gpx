@@ -1,0 +1,7 @@
+<gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1" creator="REVER https://a.rever.co" xmlns:a="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+<wpt lat="0" lon="0"/><wpt lat="0" lon="0.1188902"/>
+<rte>
+<rtept lat="0" lon="0"><extensions><a:RoutePointExtension><a:rpt lat="0" lon="0"/><a:rpt lat="0.5877059" lon="0"/><a:rpt lat="0.5877059" lon="0.1188902"/><a:rpt lat="0" lon="0.1188902"/></a:RoutePointExtension></extensions></rtept>
+<rtept lat="0" lon="0.1188902"><extensions><a:RoutePointExtension></a:RoutePointExtension></extensions></rtept>
+</rte>
+</gpx>

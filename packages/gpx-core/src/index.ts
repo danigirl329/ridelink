@@ -2,3 +2,9 @@
 export function hasGpxExtension(name: string) {
   return name.length > 4 && name.toLowerCase().endsWith(".gpx");
 }
+
+export * from "./model.ts";
+export * from "./geometry.ts";
+export { parseGpx, defaultLimits, type Limits } from "./parser.ts";
+
+export * from "./sharing.ts";

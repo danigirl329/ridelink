@@ -12,3 +12,7 @@ test-results/
 *.log
 *.gpx
 !fixtures/gpx/*.gpx
+
+.ridelink/
+*.rl-original
+*.rl-clean

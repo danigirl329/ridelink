@@ -13,7 +13,9 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "pnpm --filter @ridelink/web typecheck && tsc --noEmit",
-    "test": "vitest run packages",
+    "test": "vitest run packages apps/web/app apps/web/local",
+    "local": "node apps/web/local/server.ts",
+    "rides": "node apps/web/local/cli.ts",
     "test:e2e": "playwright test"
   },
   "devDependencies": {

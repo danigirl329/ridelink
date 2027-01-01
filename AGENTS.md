@@ -79,17 +79,17 @@ Authentication, billing, download allowances, analytics, event administration, p
 
 ## 10. Repository conventions and commands
 
-These local notes supplement sections 1–9. Follow the owner-approved scope and working promise above if older project materials differ. Phase 01 covers the web foundation and local filename selection only. Obtain explicit owner approval before starting Phase 02.
+These local notes supplement sections 1–9. Follow the owner-approved scope and working promise above if older project materials differ. Phase 01 covers the web foundation and local filename selection only. Phase 02 covers the standalone GPX engine. Phase 03 permits local browser processing and geometry preview only. Phase 04 adds owner-approved, opt-in local unlisted sharing. See ADR 004 and the sharing runbook. Keep all publishing and management local. Obtain explicit owner approval before starting Phase 05.
 
 - Read `docs/ROADMAP.md`, relevant ADRs in `docs/decisions/`, and research in `docs/research/`. Keep the roadmap and assumptions current when scope or evidence changes.
 - Keep Next.js in `apps/web`. Import shared packages through their `@ridelink/*` workspace names. Use `packages/gpx-core` for pure GPX logic, `packages/api-client` for portable contracts and HTTP clients, and `packages/database` for server-only database access. The adapter and compatibility directories are reserved for future work.
 - Default to synthetic fixtures in `fixtures/gpx/`. Never log filenames, coordinates, file contents, tokens, or private links. Keep credentials server-side.
 - Colocate Vitest tests with package code as `*.test.ts`. Put Playwright journeys in `apps/web/tests/*.spec.ts`. Check keyboard use, focus, status announcements, and narrow screens.
-- Run commands from the workspace root using Node 24 (`.nvmrc`) and pnpm 10.28.2 (`package.json`). Use `pnpm install --frozen-lockfile` with a committed lockfile. If bootstrapping without one, run `pnpm install`, review the generated lockfile, and commit it. Include lockfile updates with dependency changes.
+- Run commands from the workspace root using Node 24 (`.nvmrc`) and pnpm 12.31.0 (`package.json`). Use `pnpm install --frozen-lockfile` with a committed lockfile. If bootstrapping without one, run `pnpm install`, review the generated lockfile, and commit it. Include lockfile updates with dependency changes.
 - Start development with `pnpm dev`. Check liveness with `curl -fsS http://localhost:3000/api/v1/health`. Phase 01 requires no database or environment variables.
 - Use `pnpm format` to apply formatting where appropriate. Stop the dev server before building. Playwright starts the production build on loopback port 3100. Use `pnpm start` for manual production checks.
 
-Run the applicable checks in README order. Install Chromium before the first browser run.
+Run the applicable checks in README order. Install Chromium, Firefox and WebKit before the first browser run.
 
 ```sh
 pnpm format:check
@@ -97,6 +97,6 @@ pnpm lint
 pnpm typecheck
 pnpm test
 pnpm build
-pnpm exec playwright install chromium
+pnpm exec playwright install chromium firefox webkit
 pnpm test:e2e
 ```

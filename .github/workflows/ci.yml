@@ -19,7 +19,23 @@ jobs:
       - run: pnpm format:check
       - run: pnpm lint
       - run: pnpm typecheck
+      - name: Create isolated loopback PostgreSQL cluster
+        run: |
+          export PATH="$(pg_config --bindir):$PATH"
+          initdb -D "$RUNNER_TEMP/rlpg" -U postgres -A trust --encoding=UTF8 --locale=C
+          pg_ctl -D "$RUNNER_TEMP/rlpg" -l "$RUNNER_TEMP/rlpg.log" -o "-h 127.0.0.1 -p 54963 -k $RUNNER_TEMP" start
+          createdb -h 127.0.0.1 -p 54963 -U postgres ridelink_test
+          echo "RIDELINK_TEST_URL=postgres://postgres@127.0.0.1:54963/ridelink_test" >> "$GITHUB_ENV"
       - run: pnpm test
       - run: pnpm build
-      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm exec playwright install --with-deps chromium firefox webkit
       - run: pnpm test:e2e
+        env:
+          RIDELINK_LOCAL: "1"
+          DATABASE_URL: postgres://postgres@127.0.0.1:54963/ridelink_test
+      - name: Stop isolated cluster
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/rlpg/postmaster.pid"; then
+            "$(pg_config --bindir)/pg_ctl" -D "$RUNNER_TEMP/rlpg" stop
+          fi

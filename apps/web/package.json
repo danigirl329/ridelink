@@ -1,13 +1,15 @@
 {
   "name": "@ridelink/web",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -H 127.0.0.1",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -H 127.0.0.1",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "@ridelink/database": "workspace:*",
     "@ridelink/gpx-core": "workspace:*",
     "@ridelink/api-client": "workspace:*",
     "next": "^16.2.0",

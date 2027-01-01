@@ -1,0 +1,9 @@
+<gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1" creator="REVER https://a.rever.co" xmlns:a="http://www.garmin.com/xmlschemas/GpxExtensions/v3">
+<wpt lat="0" lon="0"/><wpt lat="0" lon="0.1188902"/>
+<trk><trkseg>
+<trkpt lat="0" lon="0"></trkpt>
+<trkpt lat="0.5877059" lon="0"></trkpt>
+<trkpt lat="0.5877059" lon="0.1188902"></trkpt>
+<trkpt lat="0" lon="0.1188902"></trkpt>
+</trkseg></trk>
+</gpx>

@@ -5,6 +5,7 @@
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "module": "esnext",
     "moduleResolution": "bundler",
     "esModuleInterop": true,
@@ -14,6 +15,7 @@
   "include": [
     "packages/**/*.ts",
     "playwright.config.ts",
-    "apps/web/tests/**/*.ts"
+    "apps/web/tests/**/*.ts",
+    "apps/web/local/**/*.ts"
   ]
 }

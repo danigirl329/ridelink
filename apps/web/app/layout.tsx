@@ -26,7 +26,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </Link>
           <nav className="flex items-center gap-6">
             <Link href="/">Home</Link>
-            <Link href="/upload">Upload GPX</Link>
+            <Link href="/upload">Preview GPX</Link>
           </nav>
         </header>
         <main>{children}</main>
